@@ -1,0 +1,58 @@
+✅ 📋 Functionalities List
+1. Add Product via Form
+ Input field for Product Name
+
+ Input field for Product Price
+
+ Input field for Image URL
+
+ A Submit button to add the product
+
+ Prevent form from refreshing the page (event.preventDefault())
+
+2. Store Product Data in State
+ Maintain a products array in the parent component using useState
+
+ When form is submitted:
+
+ Create a new product object (with name, price, image)
+
+ Add it to the products array using setProducts
+
+3. Display Product Cards in a Grid
+ Map through the products array and render each product
+
+ Show in a responsive grid layout (using CSS Grid or Flexbox)
+
+Each card should display:
+
+ Product Image
+
+ Product Name
+
+ Product Price
+
+ A Delete button
+
+4. Delete Product
+ Each product card has a delete button
+
+ Clicking it:
+
+ Calls a function passed from the parent
+
+ Removes the selected product from the products array (using .filter())
+
+5. Live Preview or Validation (optional)
+ Show preview below the form (live display of form values)
+
+ Add basic validation: prevent empty name/price
+
+🔁 Bonus Functionality (if time permits)
+ Reset form inputs after submission
+
+ Assign each product a unique id (e.g., using Date.now())
+
+ Add confirmation popup before deleting
+
+ Save products to localStorage for persistence

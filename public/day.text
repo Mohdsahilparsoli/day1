@@ -1,0 +1,67 @@
+ Day 1 – React Core Mastery (Total: 8 hours)
+🕒 Hour 1–2: Core Concepts 
+What is JSX & Virtual DOM done
+
+How React renders and updates UI (reconciliation)
+
+useState deeply: update patterns, batching, async behavior
+
+useEffect: cleanup, dependency rules, data fetch simulation
+
+📌 Mini Practice:
+Build a counter, a theme switcher, and a dynamic greeting card.
+
+🕒 Hour 3–4: Rendering & Forms
+Conditional rendering (&&, ternary, short return)
+
+List rendering (map, key)
+
+Controlled vs uncontrolled inputs
+
+Form submission handling
+
+📌 Mini Practice:
+Build a contact form with live preview and a dynamic product list with filter by category.
+
+🕒 Hour 5–6: Component Patterns
+Functional components with props
+
+Reusability: Input component, Button component
+
+Lifting state up
+
+Parent-to-child and child-to-parent communication
+
+📌 Mini Practice:
+Create a multi-input form with validation and live summary display.
+
+🕒 Hour 7: Real Project Start
+Build:
+📦 Mini Product Manager UI
+
+Add product form (name, price, image URL)
+
+Show product cards in a grid
+
+Ability to delete a product
+
+🕒 Hour 8: Review + Polish
+Add proper error handling and validations
+
+Responsive layout with CSS or Tailwind
+
+Clean up folder structure
+
+Push code to GitHub
+
+✅ Deliverables by End of Day 1
+ Counter + greeting component
+
+ Dynamic form with preview
+
+ Reusable input/button
+
+ Mini product manager app
+
+ Code pushed to GitHub
+
